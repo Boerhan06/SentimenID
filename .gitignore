@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Environment & secrets
+.env
+.env.local
+
+# Raw/cached data & large model weights
+data/raw/
+data/processed/
+data/cache/
+*.parquet
+*.arrow
+*.tsv
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.onnx.data
+*.joblib
+*.pkl
+artifacts/models/
+artifacts/checkpoints/
+artifacts/onnx/
+
+# Keep small metadata/metrics/report CSVs & JSONs in artifacts/
+!artifacts/metrics_*.json
+!artifacts/benchmark_*.json
+!artifacts/dataset_metadata.json
+!artifacts/duplicate_audit.json
+!artifacts/error_analysis_*.csv
+!artifacts/error_analysis_*.json
+
+# Notebooks & OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

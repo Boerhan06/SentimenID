@@ -1,0 +1,73 @@
+# SentimenID — Master Experiment Configuration
+project:
+  name: SentimenID
+  version: "0.1.0"
+  primary_metric: macro_f1
+  std_ddof: 1  # Sample standard deviation across seeds
+
+dataset:
+  repo_id: "indonlp/indonlu"
+  subset: "smsa"  # Supported adapters: "smsa" (primary), "emot" (fallback)
+  revision: "refs/convert/parquet"
+  parquet_commit: "76217a3cb208020cb7c02d96489497b5be3e7e11"
+  main_commit: "939bfb4e87cd0f4f717f4222ec19c55cdc302982"
+  text_column: "text"
+  label_column: "label"
+  # Deduplication policy for training split only (validation & test remain untouched for honest benchmark comparison)
+  # Options: "none", "dedup_train_intra", "dedup_train_and_remove_cross_val"
+  dedup_policy: "dedup_train_and_remove_cross_val"
+
+tokenizers:
+  indobert: "indobenchmark/indobert-base-p1"
+  distilbert_multi: "distilbert-base-multilingual-cased"
+  max_lengths_to_audit: [128, 256]
+  truncation_alert_threshold_pct: 2.0
+
+baseline:
+  random_state: 42
+  tfidf:
+    ngram_range: [1, 2]
+    max_features: 50000
+    min_df: 2
+    sublinear_tf: true
+  logreg:
+    C: 1.0
+    max_iter: 1000
+  linear_svm:
+    C: 1.0
+    max_iter: 2000
+  benchmark_warmup_runs: 20
+  benchmark_timed_runs: 200
+
+transformer:
+  models:
+    indobert:
+      pretrained_name: "indobenchmark/indobert-base-p1"
+      max_length: 128
+      batch_size: 16
+      gradient_accumulation_steps: 1
+      learning_rate: 2.0e-5
+      epochs: 4
+      warmup_ratio: 0.10
+      weight_decay: 0.01
+    distilbert_multi:
+      pretrained_name: "distilbert-base-multilingual-cased"
+      max_length: 128
+      batch_size: 16
+      gradient_accumulation_steps: 1
+      learning_rate: 3.0e-5
+      epochs: 4
+      warmup_ratio: 0.10
+      weight_decay: 0.01
+  seeds: [42, 123, 2025]
+  fp16: true
+  bf16: false
+
+paths:
+  data_dir: "data"
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  artifacts_dir: "artifacts"
+  models_dir: "artifacts/models"
+  reports_dir: "reports"
+  figures_dir: "reports/figures"

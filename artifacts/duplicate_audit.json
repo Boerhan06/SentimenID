@@ -1,0 +1,66 @@
+{
+  "intra_split": {
+    "train": {
+      "total_rows": 11000,
+      "empty_or_whitespace_rows": 0,
+      "exact_duplicate_rows": 67,
+      "exact_duplicate_pct": 0.609,
+      "exact_unique_texts": 10933,
+      "exact_label_conflict_texts": 0,
+      "normalized_duplicate_rows": 70,
+      "normalized_duplicate_pct": 0.636,
+      "normalized_unique_texts": 10930,
+      "normalized_label_conflict_texts": 1
+    },
+    "validation": {
+      "total_rows": 1260,
+      "empty_or_whitespace_rows": 0,
+      "exact_duplicate_rows": 0,
+      "exact_duplicate_pct": 0.0,
+      "exact_unique_texts": 1260,
+      "exact_label_conflict_texts": 0,
+      "normalized_duplicate_rows": 0,
+      "normalized_duplicate_pct": 0.0,
+      "normalized_unique_texts": 1260,
+      "normalized_label_conflict_texts": 0
+    },
+    "test": {
+      "total_rows": 500,
+      "empty_or_whitespace_rows": 0,
+      "exact_duplicate_rows": 0,
+      "exact_duplicate_pct": 0.0,
+      "exact_unique_texts": 500,
+      "exact_label_conflict_texts": 0,
+      "normalized_duplicate_rows": 0,
+      "normalized_duplicate_pct": 0.0,
+      "normalized_unique_texts": 500,
+      "normalized_label_conflict_texts": 0
+    }
+  },
+  "cross_split": {
+    "train_vs_validation": {
+      "exact_overlap_unique_texts": 14,
+      "exact_overlap_rows_in_right": 14,
+      "exact_label_conflicts": 0,
+      "normalized_overlap_unique_texts": 16,
+      "normalized_overlap_rows_in_right": 16,
+      "normalized_label_conflicts": 0
+    },
+    "train_vs_test": {
+      "exact_overlap_unique_texts": 0,
+      "exact_overlap_rows_in_right": 0,
+      "exact_label_conflicts": 0,
+      "normalized_overlap_unique_texts": 0,
+      "normalized_overlap_rows_in_right": 0,
+      "normalized_label_conflicts": 0
+    },
+    "validation_vs_test": {
+      "exact_overlap_unique_texts": 0,
+      "exact_overlap_rows_in_right": 0,
+      "exact_label_conflicts": 0,
+      "normalized_overlap_unique_texts": 0,
+      "normalized_overlap_rows_in_right": 0,
+      "normalized_label_conflicts": 0
+    }
+  }
+}

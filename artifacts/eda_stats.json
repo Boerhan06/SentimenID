@@ -1,0 +1,386 @@
+{
+  "class_distribution": {
+    "train": {
+      "total": 11000,
+      "counts": {
+        "positive": 6416,
+        "negative": 3436,
+        "neutral": 1148
+      },
+      "percentages": {
+        "positive": 58.33,
+        "negative": 31.24,
+        "neutral": 10.44
+      },
+      "imbalance_ratio_max_min": 5.589
+    },
+    "validation": {
+      "total": 1260,
+      "counts": {
+        "positive": 735,
+        "negative": 394,
+        "neutral": 131
+      },
+      "percentages": {
+        "positive": 58.33,
+        "negative": 31.27,
+        "neutral": 10.4
+      },
+      "imbalance_ratio_max_min": 5.611
+    },
+    "test": {
+      "total": 500,
+      "counts": {
+        "positive": 208,
+        "negative": 204,
+        "neutral": 88
+      },
+      "percentages": {
+        "positive": 41.6,
+        "negative": 40.8,
+        "neutral": 17.6
+      },
+      "imbalance_ratio_max_min": 2.364
+    }
+  },
+  "text_lengths": {
+    "train": {
+      "char_length": {
+        "mean": 188.9,
+        "median": 160.0,
+        "p95": 413.0,
+        "p99": 449.0,
+        "max": 567
+      },
+      "word_length": {
+        "mean": 32.93,
+        "median": 28.0,
+        "p95": 71.0,
+        "p99": 79.0,
+        "max": 110
+      }
+    },
+    "validation": {
+      "char_length": {
+        "mean": 186.12,
+        "median": 156.0,
+        "p95": 405.0,
+        "p99": 439.41,
+        "max": 554
+      },
+      "word_length": {
+        "mean": 32.52,
+        "median": 28.0,
+        "p95": 71.0,
+        "p99": 76.0,
+        "max": 100
+      }
+    },
+    "test": {
+      "char_length": {
+        "mean": 142.07,
+        "median": 123.0,
+        "p95": 295.0,
+        "p99": 364.03,
+        "max": 477
+      },
+      "word_length": {
+        "mean": 24.93,
+        "median": 22.0,
+        "p95": 52.0,
+        "p99": 63.01,
+        "max": 90
+      }
+    }
+  },
+  "token_lengths": {
+    "indobert": {
+      "pretrained_id": "indobenchmark/indobert-base-p1",
+      "splits": {
+        "train": {
+          "mean": 37.78,
+          "median": 33.0,
+          "p90": 73.0,
+          "p95": 79.0,
+          "p99": 89.0,
+          "max": 132,
+          "exceeds_count": {
+            "128": 1,
+            "256": 0
+          },
+          "exceeds_pct": {
+            "128": 0.009,
+            "256": 0.0
+          }
+        },
+        "validation": {
+          "mean": 37.45,
+          "median": 32.0,
+          "p90": 73.0,
+          "p95": 79.0,
+          "p99": 87.0,
+          "max": 104,
+          "exceeds_count": {
+            "128": 0,
+            "256": 0
+          },
+          "exceeds_pct": {
+            "128": 0.0,
+            "256": 0.0
+          }
+        },
+        "test": {
+          "mean": 29.07,
+          "median": 26.0,
+          "p90": 52.0,
+          "p95": 58.0,
+          "p99": 68.04,
+          "max": 111,
+          "exceeds_count": {
+            "128": 0,
+            "256": 0
+          },
+          "exceeds_pct": {
+            "128": 0.0,
+            "256": 0.0
+          }
+        }
+      }
+    },
+    "distilbert_multi": {
+      "pretrained_id": "distilbert-base-multilingual-cased",
+      "splits": {
+        "train": {
+          "mean": 49.98,
+          "median": 44.0,
+          "p90": 96.0,
+          "p95": 104.0,
+          "p99": 116.0,
+          "max": 176,
+          "exceeds_count": {
+            "128": 16,
+            "256": 0
+          },
+          "exceeds_pct": {
+            "128": 0.145,
+            "256": 0.0
+          }
+        },
+        "validation": {
+          "mean": 49.38,
+          "median": 43.0,
+          "p90": 96.1,
+          "p95": 104.0,
+          "p99": 113.0,
+          "max": 131,
+          "exceeds_count": {
+            "128": 1,
+            "256": 0
+          },
+          "exceeds_pct": {
+            "128": 0.079,
+            "256": 0.0
+          }
+        },
+        "test": {
+          "mean": 39.35,
+          "median": 35.5,
+          "p90": 69.0,
+          "p95": 80.0,
+          "p99": 97.01,
+          "max": 134,
+          "exceeds_count": {
+            "128": 1,
+            "256": 0
+          },
+          "exceeds_pct": {
+            "128": 0.2,
+            "256": 0.0
+          }
+        }
+      }
+    }
+  },
+  "linguistic_phenomena": {
+    "split_audited": "train",
+    "total_train_samples": 11000,
+    "phenomena_counts": {
+      "has_negation": 4347,
+      "has_url": 0,
+      "has_mention": 0,
+      "has_hashtag": 0,
+      "has_repeated_chars": 249,
+      "has_non_ascii_or_emoji": 0,
+      "has_slang_token": 1713
+    },
+    "phenomena_pct": {
+      "has_negation": 39.52,
+      "has_url": 0.0,
+      "has_mention": 0.0,
+      "has_hashtag": 0.0,
+      "has_repeated_chars": 2.26,
+      "has_non_ascii_or_emoji": 0.0,
+      "has_slang_token": 15.57
+    },
+    "top_20_slang_tokens": [
+      [
+        "sih",
+        533
+      ],
+      [
+        "deh",
+        379
+      ],
+      [
+        "bikin",
+        342
+      ],
+      [
+        "kok",
+        232
+      ],
+      [
+        "gue",
+        162
+      ],
+      [
+        "kayak",
+        137
+      ],
+      [
+        "nih",
+        133
+      ],
+      [
+        "lo",
+        96
+      ],
+      [
+        "dong",
+        87
+      ],
+      [
+        "lu",
+        85
+      ],
+      [
+        "aja",
+        46
+      ],
+      [
+        "gitu",
+        38
+      ],
+      [
+        "haha",
+        29
+      ],
+      [
+        "nyesel",
+        10
+      ],
+      [
+        "pake",
+        7
+      ],
+      [
+        "emang",
+        4
+      ],
+      [
+        "zonk",
+        3
+      ],
+      [
+        "wkwkwk",
+        3
+      ],
+      [
+        "udah",
+        3
+      ],
+      [
+        "yah",
+        2
+      ]
+    ],
+    "examples": {
+      "negation": [
+        {
+          "label": "neutral",
+          "text": "mohon ulama lurus dan k212 mmbri hujjah partai apa yang harus diwlh agar suara islam tidak pecah-pecah"
+        },
+        {
+          "label": "negative",
+          "text": "pakai kartu kredit bca tidak untung malah rugi besar"
+        },
+        {
+          "label": "negative",
+          "text": "sifat iri sering muncul pada orang orang yang tidak punya tujuan hidup"
+        },
+        {
+          "label": "negative",
+          "text": "pengalaman bersama indosat hari ini , semoga tidak terjadi pada pelanggan lain . sempat sampai marah-marah dengan pelayanan pelanggan indosat"
+        },
+        {
+          "label": "negative",
+          "text": "hanya mengatasi masalah kayak gini saja anies sandi tidak becus . ke mana saja pasukan kebersihan yang begitu banyak jumlah nya ?"
+        }
+      ],
+      "slang": [
+        {
+          "label": "negative",
+          "text": "hanya mengatasi masalah kayak gini saja anies sandi tidak becus . ke mana saja pasukan kebersihan yang begitu banyak jumlah nya ?",
+          "slang_tokens": "kayak"
+        },
+        {
+          "label": "negative",
+          "text": "malu - maluin nih oknum yang tidak bertanggung jawab .",
+          "slang_tokens": "nih"
+        },
+        {
+          "label": "negative",
+          "text": "suruh ngaca pemain nya ! dasar oneng ! ngomong saja masih ala betawi lu ! kampungan !",
+          "slang_tokens": "lu"
+        },
+        {
+          "label": "negative",
+          "text": "kafe ini menyajikan sensasi makan dalam gelap . cukup unik sih , tetapi lebih dari sekali , rasanya orang jarang datang lagi . hanya menarik untuk sekadar mencoba .",
+          "slang_tokens": "sih"
+        },
+        {
+          "label": "negative",
+          "text": "bikin macet saja nih orang",
+          "slang_tokens": "bikin, nih"
+        }
+      ],
+      "noise_and_symbols": [
+        {
+          "label": "neutral",
+          "text": "saya sudah registrasi tapi tidak dapat sms dari 5111 .",
+          "flags": "repeated_chars"
+        },
+        {
+          "label": "positive",
+          "text": "paling suka sama bagian lemak nya karena lumer di mulut , cuma sayang daging nya agak alot ... bumbu nya khas di banding sate-sate pada umum nya",
+          "flags": "repeated_chars"
+        },
+        {
+          "label": "positive",
+          "text": "gerai minuman di foodcourt griya metro , pilihan minuman terbatas minuman botol , kotak , dan air mineral , harga standar food court 3000 - 5000 .",
+          "flags": "repeated_chars"
+        },
+        {
+          "label": "neutral",
+          "text": "usung dedi mulyadii , golkar rayu pdip , demokrat dan ppp",
+          "flags": "repeated_chars"
+        },
+        {
+          "label": "positive",
+          "text": "pemandangan nya cakeepppp banget . apalagi pas berdiri di atas atap kaca beuuuuuh bikin panas dinginkan dengkul lemes . tapi berkesan banget .",
+          "flags": "repeated_chars"
+        }
+      ]
+    }
+  }
+}

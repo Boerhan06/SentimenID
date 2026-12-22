@@ -1,0 +1,9 @@
+[project]
+name = "sentimenid"
+version = "0.1.0"
+description = "End-to-end Indonesian sentiment classification with IndoBERT fine-tuning, error analysis, CPU optimization, and FastAPI/Streamlit serving."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

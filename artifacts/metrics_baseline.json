@@ -1,0 +1,483 @@
+{
+  "split_evaluated": "validation",
+  "test_split_touched": false,
+  "train_samples": 10916,
+  "validation_samples": 1260,
+  "deterministic": true,
+  "std_note": "N/A (deterministik)",
+  "best_tfidf_lr": {
+    "config": {
+      "name": "tfidf_lr_balanced_C2",
+      "model_type": "logreg",
+      "normalize_slang": true,
+      "remove_stopwords": false,
+      "class_weight": "balanced",
+      "C": 2.0,
+      "train_seconds": 4.38
+    },
+    "validation_metrics": {
+      "macro_f1": 0.8468,
+      "weighted_f1": 0.8842,
+      "accuracy": 0.8825,
+      "per_class_f1": {
+        "positive": 0.9211,
+        "neutral": 0.7643,
+        "negative": 0.855
+      },
+      "confusion_matrix": [
+        [
+          660,
+          25,
+          50
+        ],
+        [
+          6,
+          107,
+          18
+        ],
+        [
+          32,
+          17,
+          345
+        ]
+      ],
+      "label_order": [
+        "positive",
+        "neutral",
+        "negative"
+      ]
+    },
+    "model_path": "artifacts\\models\\baseline_tfidf_lr.joblib",
+    "model_size_mb": 1.278,
+    "cpu_benchmark": {
+      "cpu_info": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+      "cpu_count": 8,
+      "single_latency_ms": {
+        "mean": 1.8853,
+        "p50": 1.7246,
+        "p95": 3.039
+      },
+      "throughput": {
+        "batch_8_sent_per_sec": 2513.7,
+        "batch_16_sent_per_sec": 4045.3,
+        "batch_32_sent_per_sec": 5013.6
+      }
+    }
+  },
+  "best_overall_baseline": {
+    "config": {
+      "name": "tfidf_svm_balanced",
+      "model_type": "linear_svm",
+      "normalize_slang": true,
+      "remove_stopwords": false,
+      "class_weight": "balanced",
+      "C": 1.0,
+      "train_seconds": 2.791
+    },
+    "validation_metrics": {
+      "macro_f1": 0.8601,
+      "weighted_f1": 0.8917,
+      "accuracy": 0.8921,
+      "per_class_f1": {
+        "positive": 0.9266,
+        "neutral": 0.7952,
+        "negative": 0.8586
+      },
+      "confusion_matrix": [
+        [
+          682,
+          11,
+          42
+        ],
+        [
+          12,
+          99,
+          20
+        ],
+        [
+          43,
+          8,
+          343
+        ]
+      ],
+      "label_order": [
+        "positive",
+        "neutral",
+        "negative"
+      ]
+    },
+    "model_path": "artifacts\\models\\baseline_best_overall.joblib",
+    "model_size_mb": 1.147
+  },
+  "ablation_results": [
+    {
+      "name": "tfidf_lr_clean",
+      "model_type": "logreg",
+      "normalize_slang": false,
+      "remove_stopwords": false,
+      "class_weight": null,
+      "C": 1.0,
+      "train_seconds": 9.567,
+      "validation_metrics": {
+        "macro_f1": 0.8378,
+        "weighted_f1": 0.8809,
+        "accuracy": 0.8833,
+        "per_class_f1": {
+          "positive": 0.9231,
+          "neutral": 0.7421,
+          "negative": 0.8483
+        },
+        "confusion_matrix": [
+          [
+            690,
+            5,
+            40
+          ],
+          [
+            20,
+            82,
+            29
+          ],
+          [
+            50,
+            3,
+            341
+          ]
+        ],
+        "label_order": [
+          "positive",
+          "neutral",
+          "negative"
+        ]
+      }
+    },
+    {
+      "name": "tfidf_lr_slang",
+      "model_type": "logreg",
+      "normalize_slang": true,
+      "remove_stopwords": false,
+      "class_weight": null,
+      "C": 1.0,
+      "train_seconds": 4.829,
+      "validation_metrics": {
+        "macro_f1": 0.8326,
+        "weighted_f1": 0.8775,
+        "accuracy": 0.8802,
+        "per_class_f1": {
+          "positive": 0.9197,
+          "neutral": 0.7306,
+          "negative": 0.8476
+        },
+        "confusion_matrix": [
+          [
+            687,
+            6,
+            42
+          ],
+          [
+            22,
+            80,
+            29
+          ],
+          [
+            50,
+            2,
+            342
+          ]
+        ],
+        "label_order": [
+          "positive",
+          "neutral",
+          "negative"
+        ]
+      }
+    },
+    {
+      "name": "tfidf_lr_stopwords",
+      "model_type": "logreg",
+      "normalize_slang": false,
+      "remove_stopwords": true,
+      "class_weight": null,
+      "C": 1.0,
+      "train_seconds": 4.083,
+      "validation_metrics": {
+        "macro_f1": 0.8335,
+        "weighted_f1": 0.8829,
+        "accuracy": 0.8857,
+        "per_class_f1": {
+          "positive": 0.9296,
+          "neutral": 0.7215,
+          "negative": 0.8494
+        },
+        "confusion_matrix": [
+          [
+            693,
+            5,
+            37
+          ],
+          [
+            17,
+            79,
+            35
+          ],
+          [
+            46,
+            4,
+            344
+          ]
+        ],
+        "label_order": [
+          "positive",
+          "neutral",
+          "negative"
+        ]
+      }
+    },
+    {
+      "name": "tfidf_lr_slang_stopwords",
+      "model_type": "logreg",
+      "normalize_slang": true,
+      "remove_stopwords": true,
+      "class_weight": null,
+      "C": 1.0,
+      "train_seconds": 3.625,
+      "validation_metrics": {
+        "macro_f1": 0.8323,
+        "weighted_f1": 0.8814,
+        "accuracy": 0.8841,
+        "per_class_f1": {
+          "positive": 0.9281,
+          "neutral": 0.7215,
+          "negative": 0.8473
+        },
+        "confusion_matrix": [
+          [
+            691,
+            5,
+            39
+          ],
+          [
+            17,
+            79,
+            35
+          ],
+          [
+            46,
+            4,
+            344
+          ]
+        ],
+        "label_order": [
+          "positive",
+          "neutral",
+          "negative"
+        ]
+      }
+    },
+    {
+      "name": "tfidf_lr_balanced_C2",
+      "model_type": "logreg",
+      "normalize_slang": true,
+      "remove_stopwords": false,
+      "class_weight": "balanced",
+      "C": 2.0,
+      "train_seconds": 4.38,
+      "validation_metrics": {
+        "macro_f1": 0.8468,
+        "weighted_f1": 0.8842,
+        "accuracy": 0.8825,
+        "per_class_f1": {
+          "positive": 0.9211,
+          "neutral": 0.7643,
+          "negative": 0.855
+        },
+        "confusion_matrix": [
+          [
+            660,
+            25,
+            50
+          ],
+          [
+            6,
+            107,
+            18
+          ],
+          [
+            32,
+            17,
+            345
+          ]
+        ],
+        "label_order": [
+          "positive",
+          "neutral",
+          "negative"
+        ]
+      }
+    },
+    {
+      "name": "tfidf_lr_C2",
+      "model_type": "logreg",
+      "normalize_slang": true,
+      "remove_stopwords": false,
+      "class_weight": null,
+      "C": 2.0,
+      "train_seconds": 4.48,
+      "validation_metrics": {
+        "macro_f1": 0.8385,
+        "weighted_f1": 0.8805,
+        "accuracy": 0.8825,
+        "per_class_f1": {
+          "positive": 0.9228,
+          "neutral": 0.7467,
+          "negative": 0.8462
+        },
+        "confusion_matrix": [
+          [
+            687,
+            7,
+            41
+          ],
+          [
+            17,
+            84,
+            30
+          ],
+          [
+            50,
+            3,
+            341
+          ]
+        ],
+        "label_order": [
+          "positive",
+          "neutral",
+          "negative"
+        ]
+      }
+    },
+    {
+      "name": "tfidf_svm_clean",
+      "model_type": "linear_svm",
+      "normalize_slang": false,
+      "remove_stopwords": false,
+      "class_weight": null,
+      "C": 1.0,
+      "train_seconds": 2.601,
+      "validation_metrics": {
+        "macro_f1": 0.8517,
+        "weighted_f1": 0.8888,
+        "accuracy": 0.8897,
+        "per_class_f1": {
+          "positive": 0.9263,
+          "neutral": 0.7705,
+          "negative": 0.8582
+        },
+        "confusion_matrix": [
+          [
+            685,
+            11,
+            39
+          ],
+          [
+            15,
+            94,
+            22
+          ],
+          [
+            44,
+            8,
+            342
+          ]
+        ],
+        "label_order": [
+          "positive",
+          "neutral",
+          "negative"
+        ]
+      }
+    },
+    {
+      "name": "tfidf_svm_slang",
+      "model_type": "linear_svm",
+      "normalize_slang": true,
+      "remove_stopwords": false,
+      "class_weight": null,
+      "C": 1.0,
+      "train_seconds": 2.789,
+      "validation_metrics": {
+        "macro_f1": 0.8511,
+        "weighted_f1": 0.8881,
+        "accuracy": 0.8889,
+        "per_class_f1": {
+          "positive": 0.9256,
+          "neutral": 0.7705,
+          "negative": 0.8571
+        },
+        "confusion_matrix": [
+          [
+            684,
+            11,
+            40
+          ],
+          [
+            15,
+            94,
+            22
+          ],
+          [
+            44,
+            8,
+            342
+          ]
+        ],
+        "label_order": [
+          "positive",
+          "neutral",
+          "negative"
+        ]
+      }
+    },
+    {
+      "name": "tfidf_svm_balanced",
+      "model_type": "linear_svm",
+      "normalize_slang": true,
+      "remove_stopwords": false,
+      "class_weight": "balanced",
+      "C": 1.0,
+      "train_seconds": 2.791,
+      "validation_metrics": {
+        "macro_f1": 0.8601,
+        "weighted_f1": 0.8917,
+        "accuracy": 0.8921,
+        "per_class_f1": {
+          "positive": 0.9266,
+          "neutral": 0.7952,
+          "negative": 0.8586
+        },
+        "confusion_matrix": [
+          [
+            682,
+            11,
+            42
+          ],
+          [
+            12,
+            99,
+            20
+          ],
+          [
+            43,
+            8,
+            343
+          ]
+        ],
+        "label_order": [
+          "positive",
+          "neutral",
+          "negative"
+        ]
+      }
+    }
+  ]
+}
