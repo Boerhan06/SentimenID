@@ -1,0 +1,81 @@
+{
+  "model": "indobenchmark/indobert-base-p1",
+  "best_seed": 42,
+  "split_audited": "validation",
+  "test_split_touched": false,
+  "total_samples": 1260,
+  "total_errors": 64,
+  "error_rate_pct": 5.08,
+  "macro_f1_best_seed": 0.9273,
+  "accuracy_best_seed": 0.9492,
+  "confusion_matrix": [
+    [
+      707,
+      9,
+      19
+    ],
+    [
+      8,
+      111,
+      12
+    ],
+    [
+      13,
+      3,
+      378
+    ]
+  ],
+  "label_order": [
+    "positive",
+    "neutral",
+    "negative"
+  ],
+  "category_counts": {
+    "Negasi": 10,
+    "Sarkasme / ironi": 3,
+    "Bahasa gaul, typo, atau singkatan informal": 9,
+    "Label ambigu atau potensi salah anotasi": 23,
+    "Kalimat terlalu pendek / konteks tidak cukup": 5,
+    "Lainnya (sentimen campuran dalam satu kalimat)": 14
+  },
+  "category_percentages": {
+    "Negasi": 15.62,
+    "Sarkasme / ironi": 4.69,
+    "Bahasa gaul, typo, atau singkatan informal": 14.06,
+    "Label ambigu atau potensi salah anotasi": 35.94,
+    "Kalimat terlalu pendek / konteks tidak cukup": 7.81,
+    "Lainnya (sentimen campuran dalam satu kalimat)": 21.88
+  },
+  "error_transitions": [
+    {
+      "label_name": "positive",
+      "pred_label_name": "negative",
+      "count": 19
+    },
+    {
+      "label_name": "negative",
+      "pred_label_name": "positive",
+      "count": 13
+    },
+    {
+      "label_name": "neutral",
+      "pred_label_name": "negative",
+      "count": 12
+    },
+    {
+      "label_name": "positive",
+      "pred_label_name": "neutral",
+      "count": 9
+    },
+    {
+      "label_name": "neutral",
+      "pred_label_name": "positive",
+      "count": 8
+    },
+    {
+      "label_name": "negative",
+      "pred_label_name": "neutral",
+      "count": 3
+    }
+  ]
+}

@@ -13,7 +13,7 @@
       "remove_stopwords": false,
       "class_weight": "balanced",
       "C": 2.0,
-      "train_seconds": 4.38
+      "train_seconds": 4.105
     },
     "validation_metrics": {
       "macro_f1": 0.8468,
@@ -53,14 +53,14 @@
       "cpu_info": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
       "cpu_count": 8,
       "single_latency_ms": {
-        "mean": 1.8853,
-        "p50": 1.7246,
-        "p95": 3.039
+        "mean": 1.7651,
+        "p50": 1.7122,
+        "p95": 2.3164
       },
       "throughput": {
-        "batch_8_sent_per_sec": 2513.7,
-        "batch_16_sent_per_sec": 4045.3,
-        "batch_32_sent_per_sec": 5013.6
+        "batch_8_sent_per_sec": 2885.7,
+        "batch_16_sent_per_sec": 4571.4,
+        "batch_32_sent_per_sec": 5828.6
       }
     }
   },
@@ -72,7 +72,7 @@
       "remove_stopwords": false,
       "class_weight": "balanced",
       "C": 1.0,
-      "train_seconds": 2.791
+      "train_seconds": 2.579
     },
     "validation_metrics": {
       "macro_f1": 0.8601,
@@ -117,7 +117,7 @@
       "remove_stopwords": false,
       "class_weight": null,
       "C": 1.0,
-      "train_seconds": 9.567,
+      "train_seconds": 4.314,
       "validation_metrics": {
         "macro_f1": 0.8378,
         "weighted_f1": 0.8809,
@@ -158,7 +158,7 @@
       "remove_stopwords": false,
       "class_weight": null,
       "C": 1.0,
-      "train_seconds": 4.829,
+      "train_seconds": 4.379,
       "validation_metrics": {
         "macro_f1": 0.8326,
         "weighted_f1": 0.8775,
@@ -199,7 +199,7 @@
       "remove_stopwords": true,
       "class_weight": null,
       "C": 1.0,
-      "train_seconds": 4.083,
+      "train_seconds": 5.07,
       "validation_metrics": {
         "macro_f1": 0.8335,
         "weighted_f1": 0.8829,
@@ -240,7 +240,7 @@
       "remove_stopwords": true,
       "class_weight": null,
       "C": 1.0,
-      "train_seconds": 3.625,
+      "train_seconds": 3.39,
       "validation_metrics": {
         "macro_f1": 0.8323,
         "weighted_f1": 0.8814,
@@ -281,7 +281,7 @@
       "remove_stopwords": false,
       "class_weight": "balanced",
       "C": 2.0,
-      "train_seconds": 4.38,
+      "train_seconds": 4.105,
       "validation_metrics": {
         "macro_f1": 0.8468,
         "weighted_f1": 0.8842,
@@ -322,7 +322,7 @@
       "remove_stopwords": false,
       "class_weight": null,
       "C": 2.0,
-      "train_seconds": 4.48,
+      "train_seconds": 4.303,
       "validation_metrics": {
         "macro_f1": 0.8385,
         "weighted_f1": 0.8805,
@@ -363,7 +363,7 @@
       "remove_stopwords": false,
       "class_weight": null,
       "C": 1.0,
-      "train_seconds": 2.601,
+      "train_seconds": 2.649,
       "validation_metrics": {
         "macro_f1": 0.8517,
         "weighted_f1": 0.8888,
@@ -404,7 +404,7 @@
       "remove_stopwords": false,
       "class_weight": null,
       "C": 1.0,
-      "train_seconds": 2.789,
+      "train_seconds": 2.553,
       "validation_metrics": {
         "macro_f1": 0.8511,
         "weighted_f1": 0.8881,
@@ -445,7 +445,7 @@
       "remove_stopwords": false,
       "class_weight": "balanced",
       "C": 1.0,
-      "train_seconds": 2.791,
+      "train_seconds": 2.579,
       "validation_metrics": {
         "macro_f1": 0.8601,
         "weighted_f1": 0.8917,

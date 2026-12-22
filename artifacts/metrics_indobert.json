@@ -1,0 +1,149 @@
+{
+  "model_key": "indobert",
+  "pretrained_name": "indobenchmark/indobert-base-p1",
+  "split_evaluated": "validation",
+  "test_split_touched": false,
+  "gpu_name": "Tesla T4",
+  "hyperparameters": {
+    "pretrained_name": "indobenchmark/indobert-base-p1",
+    "max_length": 128,
+    "batch_size": 16,
+    "gradient_accumulation_steps": 1,
+    "learning_rate": 2e-05,
+    "epochs": 4,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01
+  },
+  "seeds": [
+    42,
+    123,
+    2025
+  ],
+  "best_seed": 42,
+  "aggregate_validation": {
+    "num_seeds": 3,
+    "std_ddof": 1,
+    "macro_f1_mean": 0.9169,
+    "macro_f1_std": 0.0092,
+    "accuracy_mean": 0.9407,
+    "accuracy_std": 0.0077,
+    "per_class_f1": {
+      "positive": {
+        "mean": 0.9617,
+        "std": 0.0042
+      },
+      "neutral": {
+        "mean": 0.8613,
+        "std": 0.011
+      },
+      "negative": {
+        "mean": 0.9278,
+        "std": 0.0132
+      }
+    }
+  },
+  "seed_runs": [
+    {
+      "seed": 42,
+      "train_seconds": 954.03,
+      "macro_f1": 0.9273,
+      "weighted_f1": 0.9491,
+      "accuracy": 0.9492,
+      "per_class_f1": {
+        "positive": 0.9665,
+        "neutral": 0.874,
+        "negative": 0.9415
+      },
+      "confusion_matrix": [
+        [
+          707,
+          9,
+          19
+        ],
+        [
+          8,
+          111,
+          12
+        ],
+        [
+          13,
+          3,
+          378
+        ]
+      ],
+      "label_order": [
+        "positive",
+        "neutral",
+        "negative"
+      ]
+    },
+    {
+      "seed": 123,
+      "train_seconds": 985.11,
+      "macro_f1": 0.9139,
+      "weighted_f1": 0.9386,
+      "accuracy": 0.9389,
+      "per_class_f1": {
+        "positive": 0.9599,
+        "neutral": 0.8549,
+        "negative": 0.9268
+      },
+      "confusion_matrix": [
+        [
+          707,
+          9,
+          19
+        ],
+        [
+          10,
+          109,
+          12
+        ],
+        [
+          21,
+          6,
+          367
+        ]
+      ],
+      "label_order": [
+        "positive",
+        "neutral",
+        "negative"
+      ]
+    },
+    {
+      "seed": 2025,
+      "train_seconds": 1011.0,
+      "macro_f1": 0.9096,
+      "weighted_f1": 0.9343,
+      "accuracy": 0.9341,
+      "per_class_f1": {
+        "positive": 0.9587,
+        "neutral": 0.8549,
+        "negative": 0.9151
+      },
+      "confusion_matrix": [
+        [
+          696,
+          8,
+          31
+        ],
+        [
+          6,
+          109,
+          16
+        ],
+        [
+          15,
+          7,
+          372
+        ]
+      ],
+      "label_order": [
+        "positive",
+        "neutral",
+        "negative"
+      ]
+    }
+  ]
+}

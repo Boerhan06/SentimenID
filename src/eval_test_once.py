@@ -23,6 +23,7 @@ import joblib
 import numpy as np
 import pandas as pd
 
+from src.baseline import BaselineTextCleaner  # noqa: F401
 from src.config import load_config, resolve_path
 from src.data_prep import minimal_clean_transformer
 from src.evaluate import compute_classification_metrics, plot_confusion_matrix

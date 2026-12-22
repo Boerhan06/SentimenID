@@ -1,0 +1,144 @@
+{
+  "generated_at_utc": "2026-12-22T04:45:46.989241+00:00",
+  "split_benchmarked": "validation",
+  "test_split_touched": false,
+  "cpu_environment": {
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "cpu_count_logical": 8,
+    "num_threads_used": 4,
+    "pytorch_version": "2.16.0+cpu",
+    "pytorch_quant_engine": "fbgemm",
+    "os": "Windows 11"
+  },
+  "fp32_vs_onnx_parity": {
+    "num_samples_checked": 32,
+    "max_abs_logit_diff": 2e-06,
+    "mean_abs_logit_diff": 0.0,
+    "max_abs_prob_diff": 0.0,
+    "argmax_agreement_pct": 100.0,
+    "parity_passed": true
+  },
+  "recommended_cpu_backend": "onnx_int8",
+  "variants": {
+    "pytorch_fp32": {
+      "validation_metrics": {
+        "macro_f1": 0.9273,
+        "accuracy": 0.9492,
+        "per_class_f1": {
+          "positive": 0.9665,
+          "neutral": 0.874,
+          "negative": 0.9415
+        }
+      },
+      "single_latency_ms": {
+        "mean": 257.09,
+        "p50": 237.21,
+        "p95": 473.51
+      },
+      "throughput": {
+        "batch_8_sent_per_sec": 3.77,
+        "batch_16_sent_per_sec": 4.18,
+        "batch_32_sent_per_sec": 4.09
+      },
+      "model_size_mb": 474.74,
+      "vs_pytorch_fp32": {
+        "macro_f1_abs_diff": 0.0,
+        "macro_f1_rel_diff_pct": 0.0,
+        "p50_latency_reduction_pct": 0.0,
+        "mean_latency_reduction_pct": 0.0,
+        "p50_speedup_x": 1.0,
+        "size_reduction_pct": 0.0
+      }
+    },
+    "pytorch_int8": {
+      "validation_metrics": {
+        "macro_f1": 0.9292,
+        "accuracy": 0.95,
+        "per_class_f1": {
+          "positive": 0.9665,
+          "neutral": 0.8784,
+          "negative": 0.9426
+        }
+      },
+      "single_latency_ms": {
+        "mean": 204.71,
+        "p50": 192.72,
+        "p95": 362.72
+      },
+      "throughput": {
+        "batch_8_sent_per_sec": 4.76,
+        "batch_16_sent_per_sec": 5.29,
+        "batch_32_sent_per_sec": 5.45
+      },
+      "model_size_mb": 230.16,
+      "vs_pytorch_fp32": {
+        "macro_f1_abs_diff": 0.0019,
+        "macro_f1_rel_diff_pct": 0.205,
+        "p50_latency_reduction_pct": 18.76,
+        "mean_latency_reduction_pct": 20.37,
+        "p50_speedup_x": 1.23,
+        "size_reduction_pct": 51.52
+      }
+    },
+    "onnx_fp32": {
+      "validation_metrics": {
+        "macro_f1": 0.9273,
+        "accuracy": 0.9492,
+        "per_class_f1": {
+          "positive": 0.9665,
+          "neutral": 0.874,
+          "negative": 0.9415
+        }
+      },
+      "single_latency_ms": {
+        "mean": 131.78,
+        "p50": 118.03,
+        "p95": 250.16
+      },
+      "throughput": {
+        "batch_8_sent_per_sec": 5.19,
+        "batch_16_sent_per_sec": 5.4,
+        "batch_32_sent_per_sec": 4.89
+      },
+      "model_size_mb": 475.0,
+      "vs_pytorch_fp32": {
+        "macro_f1_abs_diff": 0.0,
+        "macro_f1_rel_diff_pct": 0.0,
+        "p50_latency_reduction_pct": 50.24,
+        "mean_latency_reduction_pct": 48.74,
+        "p50_speedup_x": 2.01,
+        "size_reduction_pct": -0.05
+      }
+    },
+    "onnx_int8": {
+      "validation_metrics": {
+        "macro_f1": 0.9274,
+        "accuracy": 0.9492,
+        "per_class_f1": {
+          "positive": 0.9665,
+          "neutral": 0.874,
+          "negative": 0.9416
+        }
+      },
+      "single_latency_ms": {
+        "mean": 62.71,
+        "p50": 57.1,
+        "p95": 117.37
+      },
+      "throughput": {
+        "batch_8_sent_per_sec": 11.2,
+        "batch_16_sent_per_sec": 12.77,
+        "batch_32_sent_per_sec": 10.82
+      },
+      "model_size_mb": 119.52,
+      "vs_pytorch_fp32": {
+        "macro_f1_abs_diff": 0.0001,
+        "macro_f1_rel_diff_pct": 0.011,
+        "p50_latency_reduction_pct": 75.93,
+        "mean_latency_reduction_pct": 75.61,
+        "p50_speedup_x": 4.15,
+        "size_reduction_pct": 74.82
+      }
+    }
+  }
+}

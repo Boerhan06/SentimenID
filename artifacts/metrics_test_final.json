@@ -1,0 +1,103 @@
+{
+  "split_evaluated": "test",
+  "evaluated_at_utc": "2026-12-22T04:47:24.417280+00:00",
+  "test_samples": 500,
+  "models": {
+    "tfidf_lr": {
+      "macro_f1": 0.7148,
+      "weighted_f1": 0.7463,
+      "accuracy": 0.754,
+      "per_class_f1": {
+        "positive": 0.7486,
+        "neutral": 0.5802,
+        "negative": 0.8156
+      },
+      "confusion_matrix": [
+        [
+          131,
+          22,
+          55
+        ],
+        [
+          11,
+          47,
+          30
+        ],
+        [
+          0,
+          5,
+          199
+        ]
+      ],
+      "label_order": [
+        "positive",
+        "neutral",
+        "negative"
+      ]
+    },
+    "distilbert_multi": {
+      "macro_f1": 0.8108,
+      "weighted_f1": 0.8438,
+      "accuracy": 0.85,
+      "per_class_f1": {
+        "positive": 0.8829,
+        "neutral": 0.6712,
+        "negative": 0.8784
+      },
+      "confusion_matrix": [
+        [
+          181,
+          8,
+          19
+        ],
+        [
+          13,
+          49,
+          26
+        ],
+        [
+          8,
+          1,
+          195
+        ]
+      ],
+      "label_order": [
+        "positive",
+        "neutral",
+        "negative"
+      ]
+    },
+    "indobert": {
+      "macro_f1": 0.9,
+      "weighted_f1": 0.9218,
+      "accuracy": 0.924,
+      "per_class_f1": {
+        "positive": 0.9398,
+        "neutral": 0.8075,
+        "negative": 0.9528
+      },
+      "confusion_matrix": [
+        [
+          195,
+          8,
+          5
+        ],
+        [
+          10,
+          65,
+          13
+        ],
+        [
+          2,
+          0,
+          202
+        ]
+      ],
+      "label_order": [
+        "positive",
+        "neutral",
+        "negative"
+      ]
+    }
+  }
+}
